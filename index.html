@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>DupliAnalyzer</title>
+    <style>
+      body { font-family: Arial; margin: 20px; }
+      .group { border: 1px solid #ccc; padding: 10px; margin: 10px 0; }
+      button { margin: 5px; padding: 6px 12px; }
+    </style>
+  </head>
+  <body>
+    <h1>🔍 DupliAnalyze</h1>
+
+    <div id="home">
+      <input id="folderPath" type="text" placeholder="Enter folder path" size="50"/>
+      <button id="browseBtn">Browse</button>
+      <button id="scanBtn">Scan</button>
+    </div>
+
+    <div id="results" style="display:none;"></div>
+
+    <script src="./rerender.js"></script>
+  </body>
+</html>
